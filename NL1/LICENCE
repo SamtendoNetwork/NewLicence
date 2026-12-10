@@ -22,7 +22,10 @@ An interactive user interface displays "Appropriate Legal Notices" to the extent
 Any source code in The Program licenced under This Licence is protected under the whole licence, regardless of the author of any part of the code. The source shall not be modified, redistributed or transmitted without explicit written permission from Samtendo Network.
 
 2. Hosting
-Hosting any source code or binary, and providing it to any user, is prohibited unless explicit permission is given from Samtendo Network.
+Hosting any source code or binary, and providing it to the public, is prohibited unless explicit permission is given from Samtendo Network. Private instances, for contribution and development, are permitted, but Samtendo Network reserves the exclusive right to decide what is public or not.
 
 3. Acceptance of This Licence
-By receiving responses from any covered work, 
+By contributing to, modifying or cloning this repository to a local machine, this indicates your acceptance of this licence. Simply just using software under this licence does not signify your acceptance.
+
+4. Contribution
+Showing any part of a codebase licensed under Samtendo New Licence to an Artificial Intelligence model is prohibited.
